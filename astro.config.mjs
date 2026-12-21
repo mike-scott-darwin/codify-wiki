@@ -54,6 +54,8 @@ export default defineConfig({
         '/notes/your-audience':              '/',
         '/notes/your-offer':                 '/',
         '/notes/your-beliefs':               '/',
+        // 2026-12-21
+        '/updates/2026-01-21':               '/updates/2026-12-21',
     },
 
     markdown: {
