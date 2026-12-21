@@ -3,7 +3,7 @@ title: "Keeping you found"
 visibility: public
 status: live
 created: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-21
 tags: [offer, monthly]
 aliases: [keeping-you-found]
 summary: "A site goes stale the day it ships. Every month we pull your business back into line everywhere customers look, and we tell you exactly how much we'll do."
@@ -38,7 +38,7 @@ A ranking, a lead count, a revenue number, or anything else we don't control. We
 
 ## If you stop
 
-Everything we built is yours and it stays live. Nothing switches off. What stops is the keeping-current.
+Everything we built is yours and it stays live. Nothing switches off. You get a copy of every page we built and written steps for moving it. What stops is the keeping-current.
 
 ---
 

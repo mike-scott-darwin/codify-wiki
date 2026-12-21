@@ -3,7 +3,7 @@ title: "We build the website, and we keep you found"
 visibility: public
 status: updated
 created: 2026-05-30
-updated: 2026-10-19
+updated: 2026-12-21
 tags: [offer]
 aliases: [how-codify-works]
 summary: "Two things. Your website, rewritten so the lines that sell you trace to something a customer actually wrote. Then, every month, keeping it and everywhere else you're listed saying the same true thing."
@@ -13,7 +13,7 @@ Two things, and that's the whole offer.
 
 ## The website
 
-Your site, rewritten so the lines that sell you trace to something one of your customers actually wrote. In public, in a review, with a date on it. The rest (what you do, where, and who does it) comes from what you've already written or told us. Your brand, your photos, your old addresses still working, so you don't lose what you already earn.
+Your site, rewritten so the lines that sell you trace to something one of your customers actually wrote. In public, in a review, with a date on it. The rest (what you do, where, and who does it) comes from what you've already written or told us. Your brand, your photos, your old addresses still working, so you don't lose what you already earn. And you own all of it, in your own name.
 
 We agree the page list first. Then we quote, and the number holds. → [[the-website|The website]]
 
@@ -45,9 +45,13 @@ The website is quoted once the page list is agreed, not before. The monthly depe
 
 ## How it starts: free
 
-We read 30 or more of your public reviews, rebuild your actual homepage from what they say, and send you a live link. Your brand, your photos, your layout. Only the words change, and each change is marked with the review it came from, so you can check our working instead of taking our word for it.
+We read 30 or more of your public reviews, rebuild your actual homepage from what they say, and send you a live link. Your brand and your photos, laid out for the seven seconds a visitor gives a homepage. Each change is marked with the review it came from, so you can check our working instead of taking our word for it.
 
-24 to 48 hours. No card, nothing to install, no call. Then you decide whether you want the rest of the site done the same way. → [[a-worked-example|A worked example]]
+24 to 48 hours. No card, nothing to install, no call. → [[a-worked-example|A worked example]]
+
+**Or start with the reading.** Send us your web address and within two working days you get one email: what your customers praise most, ranked, in their own words, and what AI assistants say when someone asks about you. No call, and nothing is built unless you ask for it after reading. → [Send your web address](https://codify.build/get-started)
+
+Then you decide whether you want the rest of the site done the same way. If you do, we agree the page list together, you get a written quote, and the rest of the site starts once the first payment is in.
 
 ## What we don't do
 

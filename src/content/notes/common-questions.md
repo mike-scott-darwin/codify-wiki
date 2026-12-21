@@ -3,7 +3,7 @@ title: "Common questions"
 visibility: public
 status: updated
 created: 2026-05-30
-updated: 2026-10-19
+updated: 2026-12-21
 tags: [questions]
 aliases: [common-questions]
 summary: "The questions we actually get: the price, rankings, whether you have to take the monthly, and what happens if you stop."
@@ -31,7 +31,7 @@ Cheaper buys less, not the same thing discounted. Fewer pages is a smaller rebui
 A marketing hire is about $140,000 a year and you'd still be managing them. And when they leave, everything they worked out about your business leaves with them. Here it's written down and it stays.
 
 **"Do I have to take calls?"**
-Not to get started. We do the reading ourselves and ask you for a few things you already have. Once you're on a monthly plan, it's a call a month.
+Not to get started. We do the reading ourselves and ask you for a few things you already have. The free homepage and the free reading both arrive by email, with no call. Once you're on a monthly plan, it's a call a month.
 
 **"I'm not technical."**
 You don't need to be, and there's nothing to learn. The work shows up in the account you already use.
@@ -40,7 +40,7 @@ You don't need to be, and there's nothing to learn. The work shows up in the acc
 In your own accounts. Your customer data stays where it is now; we don't keep a copy. We never hold your sending details and we never press send.
 
 **"What if I stop?"**
-Everything we built is yours and it stays live. Nothing switches off. What stops is the keeping-current.
+Everything we built is yours and it stays live. Nothing switches off. You get a copy of every page we built and written steps for moving it. What stops is the keeping-current.
 
 ---
 
