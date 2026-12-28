@@ -5,14 +5,10 @@
   "observability": {
     "enabled": true
   },
-  "main": "dist/_worker.js/index.js",
-  "compatibility_flags": [
-    "global_fetch_strictly_public",
-    "nodejs_compat"
-  ],
+  // Plain files only: no Worker script (2026-12-28).
   "assets": {
-    "binding": "ASSETS",
-    "directory": "dist"
+    "directory": "dist",
+    "not_found_handling": "404-page"
   },
 
   // Custom domain. codify.build's DNS is already on Cloudflare (greg/gail.ns),

@@ -1,10 +1,9 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
+import { unified } from '@astrojs/markdown-remark';
 import sitemap from '@astrojs/sitemap';
 import backlinks from './astro.backlinks.ts';
+import redirectsFile from './astro.redirects.ts';
 import remarkWikiLinks from './remark-wikilinks.ts';
-
-import cloudflare from "@astrojs/cloudflare";
 
 // https://astro.build/config
 export default defineConfig({
@@ -59,15 +58,12 @@ export default defineConfig({
     },
 
     markdown: {
-		remarkPlugins: [remarkWikiLinks],
+		processor: unified({ remarkPlugins: [remarkWikiLinks] }),
 	},
 
     integrations: [
-		tailwind({
-			// Don't apply Tailwind's base styles - preserve our design system
-			applyBaseStyles: false,
-		}),
 		backlinks(),
+		redirectsFile(),
 		sitemap({
 			changefreq: 'weekly',
 			priority: 0.7,
@@ -75,6 +71,11 @@ export default defineConfig({
 		}),
 	],
 
-    output: "hybrid",
-    adapter: cloudflare()
+    // Every page is built ahead of time and served as a plain file: there is no server code to
+    // attack or patch (2026-12-28). `redirects: false` stops Astro writing a forwarding page per
+    // retired address; astro.redirects.ts writes Cloudflare's _redirects file instead, so they stay 301s.
+    output: 'static',
+    // Astro 7's default drops spaces between neighbouring words and tags; true keeps them.
+    compressHTML: true,
+    build: { redirects: false },
 });
