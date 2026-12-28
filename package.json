@@ -13,22 +13,21 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.0",
-    "@astrojs/cloudflare": "11",
-    "@astrojs/sitemap": "^3.6.0",
-    "@astrojs/tailwind": "^5.1.0",
-    "@tailwindcss/typography": "^0.5.10",
-    "astro": "^4.15.0",
-    "globby": "^14.0.0",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.3",
+    "globby": "^14.1.0",
     "gray-matter": "^4.0.3",
-    "sharp": "^0.33.0",
-    "tailwindcss": "^3.4.0",
-    "unist-util-visit": "^5.0.0"
+    "sharp": "^0.35.6",
+    "tailwindcss": "^3.4.19",
+    "unist-util-visit": "^5.2.0"
   },
   "devDependencies": {
-    "autoprefixer": "^10.4.16",
-    "puppeteer": "^24.25.0",
-    "typescript": "^5.6.0",
-    "wrangler": "^4.94.0"
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "puppeteer": "^26.3.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.177.0"
   }
 }

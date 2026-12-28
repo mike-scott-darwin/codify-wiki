@@ -1,0 +1,24 @@
+---
+import Header from '../components/Header.astro';
+import SearchModal from '../components/SearchModal.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/design-system.css';
+import '../styles/notes.css';
+---
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Page not found | Codify</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+</head>
+<body>
+  <Header />
+  <SearchModal />
+  <main style="max-width: 40rem; margin: 0 auto; padding: 8rem 1.5rem 4rem;">
+    <h1>Page not found</h1>
+    <p>There is nothing at this address. <a href="/">Start at the first page</a>, or <a href="/notes/">see every page</a>.</p>
+  </main>
+  <Footer />
+</body>
+</html>

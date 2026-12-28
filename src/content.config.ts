@@ -1,9 +1,11 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 export const collections = {
 	// Andy-style atomic notes collection (notes-only site)
 	notes: defineCollection({
-		type: 'content',
+		loader: glob({ pattern: '**/*.md', base: './src/content/notes' }),
 		schema: z.object({
 			title: z.string(),
 			// Privacy by default
@@ -30,7 +32,7 @@ export const collections = {
 	}),
 	// Deep research reports (long-form, separate from atomic notes)
 	research: defineCollection({
-		type: 'content',
+		loader: glob({ pattern: '**/*.md', base: './src/content/research' }),
 		schema: z.object({
 			title: z.string(),
 			author: z.string().default('Michael Scott'),
@@ -55,7 +57,7 @@ export const collections = {
 	}),
 	// Daily/weekly changelog updates (meta-content about wiki changes)
 	updates: defineCollection({
-		type: 'content',
+		loader: glob({ pattern: '**/*.md', base: './src/content/updates' }),
 		schema: z.object({
 			title: z.string(),
 			// ISO date for the update (yyyy-mm-dd)
