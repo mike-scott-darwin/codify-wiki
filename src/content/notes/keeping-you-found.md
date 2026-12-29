@@ -1,9 +1,9 @@
 ---
 title: "Keeping you found"
 visibility: public
-status: live
+status: updated
 created: 2026-10-19
-updated: 2026-12-21
+updated: 2026-12-29
 tags: [offer, monthly]
 aliases: [keeping-you-found]
 summary: "A site goes stale the day it ships. Every month we pull your business back into line everywhere customers look, and we tell you exactly how much we'll do."
@@ -17,7 +17,7 @@ Reviews keep arriving. What people ask for shifts. You add a service, you drop o
 
 We pull it all back into line, so your business is described the same true way everywhere it's read: your pages, your Google listing, the replies to your reviews, and, if your plan covers them, your emails, your social posts, your ads and the quotes that went quiet.
 
-We also check what AI assistants say when someone asks about you, and show you what we find next to what they said last time. When one of them has your address wrong, or thinks you do a different trade, there's no trick to it. The only thing that helps is the same true description of your business, published everywhere it's read and kept current. We can't make any of them say a particular thing, and we won't tell you we can.
+On the larger plan we also check, every three months, what AI assistants say when someone asks about you, and show you what we find next to what they said last time. When one of them has your address wrong, or thinks you do a different trade, there's no trick to it. The only thing that helps is the same true description of your business, published everywhere it's read and kept current. We can't make any of them say a particular thing, and we won't tell you we can.
 
 ## Everything has a number on it
 
@@ -25,12 +25,15 @@ We also check what AI assistants say when someone asks about you, and show you w
 
 Anything past that is real work. We'll name it and quote it. We won't fold it in quietly and get slower at everything else.
 
+There are two plans. What each one covers, and the price, is on [the pricing page](https://codify.build/pricing).
+
 ## How it runs
 
 - **A person reads everything before it reaches you.** Not a spot-check. Every batch.
-- **It waits in your own account.** Drafts, ready and unsent. You press send. We never do.
-- **A call a month.** What changed, what came in, what to do next.
-- **Month to month.** Cancel any time.
+- **Review replies and Google posts go up once you've said yes.** If a customer is unhappy, we ask you before we answer.
+- **Emails wait in your own account.** Drafts, ready and unsent. You press send. We never do.
+- **A text each month** with your numbers, and what hasn't worked. On the larger plan there's a call too, if you want one.
+- **Three months to start, then month by month.** You pay the first three together and your new homepage is included. They aren't refunded, with one exception: if your website can't take the new homepage and we didn't tell you first, you choose the new words on your own page, or your money back. After that you can stop any time.
 
 ## What we won't promise
 
