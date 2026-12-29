@@ -1,27 +1,31 @@
 ---
-title: "We build the website, and we keep you found"
+title: "We put the reasons customers chose you where the next one looks"
 visibility: public
 status: updated
 created: 2026-05-30
-updated: 2026-12-21
+updated: 2026-12-29
 tags: [offer]
 aliases: [how-codify-works]
-summary: "Two things. Your website, rewritten so the lines that sell you trace to something a customer actually wrote. Then, every month, keeping it and everywhere else you're listed saying the same true thing."
+summary: "On your website, on your Google listing, and in the replies to your reviews. First we put it right. Then, every month, we keep it right."
 ---
 
-Two things, and that's the whole offer.
+On your website, on your Google listing, and in the replies to your reviews.
 
-## The website
+Two things, and that's the whole offer. First we put it right. Then we keep it right.
+
+## Put it right, once
 
 Your site, rewritten so the lines that sell you trace to something one of your customers actually wrote. In public, in a review, with a date on it. The rest (what you do, where, and who does it) comes from what you've already written or told us. Your brand, your photos, your old addresses still working, so you don't lose what you already earn. And you own all of it, in your own name.
 
+If your site can take the changes, it stays where it is. If it can't, we build you one that can. Your Google listing is brought into line with it.
+
 We agree the page list first. Then we quote, and the number holds. → [[the-website|The website]]
 
-## Keeping you found
+## Keep it right, every month
 
 A site goes stale the day it ships. Reviews keep arriving, what people ask for shifts, and the description of your business drifts out of date in the places customers actually look.
 
-Every month we pull it all back into line: your pages, your Google listing, the replies to your reviews, and whatever else your plan covers. We also check what AI assistants say when someone asks about you, and show you what we find. → [[keeping-you-found|Keeping you found]]
+Every month we pull it all back into line: your pages, your Google listing, the replies to your reviews, and whatever else your plan covers. On the larger plan we also check, every three months, what AI assistants say when someone asks about you, and show you what we find. → [[keeping-you-found|Keeping you found]]
 
 ## Why it's different
 
@@ -39,9 +43,9 @@ Three things follow:
 
 ## What it costs
 
-Both are quoted against what you're handing over. Neither has a published price.
+**The monthly has two plans, each with a fixed price and a counted list.** Both are on [the pricing page](https://codify.build/pricing). Each one starts with the first three months paid together, and your new homepage is included. After that it's month by month.
 
-The website is quoted once the page list is agreed, not before. The monthly depends on how much you hand over, and whatever it covers is written down, with the numbers in it, before you sign anything.
+**The rest of your website is quoted** once the page list is agreed, not before. Anything past what a plan covers is quoted too, before you sign anything.
 
 ## How it starts: free
 
@@ -57,7 +61,7 @@ Then you decide whether you want the rest of the site done the same way. If you 
 
 - **Rankings.** We don't promise them. Nobody controls them, and anyone promising a position is guessing.
 - **Your ad spend.** We write the ads. We don't set budgets or answer for what a campaign returns.
-- **Sending.** Everything waits in your own account for you. We never press send.
+- **Sending.** Emails wait as drafts in your own account. We never press send.
 - **Your phone.** We don't answer it or run your sales calls.
 - **Design from scratch.** No logos, no brand identity, no photography. We use what you already have.
 

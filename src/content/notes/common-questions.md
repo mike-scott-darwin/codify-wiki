@@ -3,7 +3,7 @@ title: "Common questions"
 visibility: public
 status: updated
 created: 2026-05-30
-updated: 2026-12-21
+updated: 2026-12-29
 tags: [questions]
 aliases: [common-questions]
 summary: "The questions we actually get: the price, rankings, whether you have to take the monthly, and what happens if you stop."
@@ -22,7 +22,7 @@ We won't promise you a position, and anyone who does is guessing. The rules chan
 No, and nothing is held back if you don't. The site is finished and it's yours. The monthly is what keeps it true as your reviews keep coming in.
 
 **"Is there a setup fee on the monthly?"**
-No. The site already happened and you paid for it once.
+No. The first three months are paid together when you start, at the normal monthly price, and they aren't refunded. After that you pay month by month and can stop any time. Both plans are on [the pricing page](https://codify.build/pricing).
 
 **"Do you have anything cheaper?"**
 Cheaper buys less, not the same thing discounted. Fewer pages is a smaller rebuild. Handing over less is a smaller monthly. What we won't do is quote you the same work for less and find the time back somewhere you can't see.
@@ -31,7 +31,7 @@ Cheaper buys less, not the same thing discounted. Fewer pages is a smaller rebui
 A marketing hire is about $140,000 a year and you'd still be managing them. And when they leave, everything they worked out about your business leaves with them. Here it's written down and it stays.
 
 **"Do I have to take calls?"**
-Not to get started. We do the reading ourselves and ask you for a few things you already have. The free homepage and the free reading both arrive by email, with no call. Once you're on a monthly plan, it's a call a month.
+Not to get started. We do the reading ourselves and ask you for a few things you already have. The free homepage and the free reading both arrive by email, with no call. On a monthly plan, you get a text each month. The larger plan adds a call if you want one.
 
 **"I'm not technical."**
 You don't need to be, and there's nothing to learn. The work shows up in the account you already use.
